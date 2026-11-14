@@ -3,10 +3,17 @@ SPDX-FileCopyrightText: 2026 Antonio De Gaetano <antux912012@users.noreply.githu
 SPDX-License-Identifier: GPL-3.0-or-later
 -->
 
-### 🌿 Imladris IDE (v0.19.0)
+### 🌿 Imladris IDE (v0.24.2)
 
 * [[Home|Home]]
 * 🌐 [Official Landing Page](https://antux912012.github.io/imladris/)
+
+#### 👥 10-Persona User Study & Validation
+* [[Methodology & Provenance|User-Study-Methodology]]
+* [[Personas Group 1 (Applied & Enterprise)|User-Study-Group-1]]
+* [[Personas Group 2 (Academic & Students)|User-Study-Group-2]]
+* [[Statistical Analysis & Triage|User-Study-Statistical-Analysis]]
+* [[Implemented Core Improvements|Implemented-Core-Improvements]]
 
 #### 🚀 Getting Started
 * [[Installation & Building|Installation-and-Building]]
